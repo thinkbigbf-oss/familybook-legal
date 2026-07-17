@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Family Budget</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; padding: 24px 20px 64px; max-width: 720px;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+          "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: #1c1c1e; background: #fff;
+    -webkit-text-size-adjust: 100%; word-wrap: break-word;
+  }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 21px; line-height: 1.3; margin: 36px 0 10px; padding-top: 4px; }
+  h3 { font-size: 17px; margin: 22px 0 6px; }
+  p, li { margin: 10px 0; }
+  ul { padding-left: 22px; }
+  a { color: #007aff; }
+  code { background: #f2f2f7; padding: 1px 5px; border-radius: 4px; font-size: 15px; }
+  .meta { color: #8e8e93; font-size: 15px; margin: 0 0 8px; }
+  .lang { margin: 16px 0 28px; font-size: 15px; }
+  .note {
+    border-left: 3px solid #34c759; background: #f2f9f4;
+    padding: 10px 14px; margin: 16px 0; border-radius: 0 8px 8px 0;
+  }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 420px; font-size: 15px; }
+  th, td { border: 1px solid #e5e5ea; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f2f2f7; font-weight: 600; }
+  hr { border: 0; border-top: 1px solid #e5e5ea; margin: 40px 0; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; background: #000; }
+    code, th { background: #1c1c1e; }
+    th, td { border-color: #2c2c2e; }
+    .note { background: #10250f; border-left-color: #30d158; }
+    a { color: #0a84ff; }
+    hr { border-top-color: #2c2c2e; }
+    .meta { color: #98989d; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Family Budget (家庭账本) &middot; Last updated: July 17, 2026</p>
+<p class="lang"><strong>English</strong> &middot; <a href="privacy.zh.html">简体中文</a> &middot; <a href="terms.html">Terms of Service</a></p>
+
+<p>This Privacy Policy explains what Family Budget ("the App", "we", "us") collects, why, where it is stored, and what control you have over it. Family Budget is an independent app developed by Bingyan Dou. Contact: <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a>.</p>
+
+<div class="note">
+<strong>Summary.</strong> Your ledger lives on your device first. We do not sell your data, we do not run ads, and we do not use any third-party advertising or analytics/tracking SDKs. We do not track you across other apps or websites. Precise GPS coordinates are never stored on our servers. Photos and voice recordings are never stored on our servers.
+</div>
+
+<h2>1. Who is the data controller</h2>
+<p>Bingyan Dou, individual developer, is the data controller for the purposes of the EU/UK General Data Protection Regulation (GDPR). You can reach the controller at <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a>.</p>
+
+<h2>2. What we collect and why</h2>
+
+<div class="tablewrap">
+<table>
+<tr><th>Data</th><th>Why</th><th>Where it is stored</th><th>Legal basis (GDPR)</th></tr>
+<tr>
+  <td>Email address</td>
+  <td>To create and authenticate your account, and to sync your ledger across your devices.</td>
+  <td>Supabase (United States, West US region). Never stored in plain text on our side beyond what the authentication service requires.</td>
+  <td>Performance of a contract (Art. 6(1)(b))</td>
+</tr>
+<tr>
+  <td>Apple ID identifier (only if you use Sign in with Apple)</td>
+  <td>To authenticate your account without a password. If you choose Apple's "Hide My Email", we only ever receive the relay address.</td>
+  <td>Supabase (United States)</td>
+  <td>Performance of a contract (Art. 6(1)(b))</td>
+</tr>
+<tr>
+  <td>Transaction records — amount, type (expense/income), category and sub-category, your note, timestamp, source, and an optional place name</td>
+  <td>This is the core function of the App: your ledger.</td>
+  <td>Your device (local SQLite) first; then synced to Supabase (United States) when you are signed in.</td>
+  <td>Performance of a contract (Art. 6(1)(b))</td>
+</tr>
+<tr>
+  <td>Family member labels — a name, colour and avatar you type in yourself</td>
+  <td>So you can tag which family member a transaction belongs to.</td>
+  <td>Your device, then Supabase (United States).</td>
+  <td>Performance of a contract (Art. 6(1)(b))</td>
+</tr>
+<tr>
+  <td>Budgets and savings plans</td>
+  <td>To calculate budget progress and savings check-ins.</td>
+  <td>Your device, then Supabase (United States).</td>
+  <td>Performance of a contract (Art. 6(1)(b))</td>
+</tr>
+<tr>
+  <td>Approximate location (optional — see §4)</td>
+  <td>To automatically fill in the <em>name</em> of the place where you spent money.</td>
+  <td>GPS coordinates are used on your device only and are discarded. Only the resulting place name (e.g. "Whole Foods Market") is saved with the transaction.</td>
+  <td>Consent (Art. 6(1)(a)) — you can withdraw it at any time</td>
+</tr>
+<tr>
+  <td>Receipt photos (optional — see §5)</td>
+  <td>To read the amount and category off a receipt so you do not have to type it.</td>
+  <td>Sent for processing and discarded. Not stored by us, not saved into your ledger.</td>
+  <td>Consent (Art. 6(1)(a))</td>
+</tr>
+<tr>
+  <td>Voice input (optional — see §5)</td>
+  <td>To let you record a transaction by speaking instead of typing.</td>
+  <td>Audio is handled by your device's operating system and never reaches our servers. Only the resulting text is processed.</td>
+  <td>Consent (Art. 6(1)(a))</td>
+</tr>
+<tr>
+  <td>Pasted bill text (optional) — e.g. a bank SMS or a payment app export you paste in yourself</td>
+  <td>To extract the amount and category automatically.</td>
+  <td>Sent for processing and discarded. Only the extracted result is saved.</td>
+  <td>Consent (Art. 6(1)(a))</td>
+</tr>
+<tr>
+  <td>AI usage counter — your account ID, a date, and a number</td>
+  <td>To enforce a fair-use daily limit on AI features and prevent abuse of our API costs.</td>
+  <td>Supabase (United States).</td>
+  <td>Legitimate interest (Art. 6(1)(f))</td>
+</tr>
+<tr>
+  <td>Subscription status (only if you purchase a subscription)</td>
+  <td>To unlock paid features and restore purchases across your devices.</td>
+  <td>RevenueCat and Apple. We never see or receive your payment card details.</td>
+  <td>Performance of a contract (Art. 6(1)(b))</td>
+</tr>
+</table>
+</div>
+
+<h3>What we do <em>not</em> collect</h3>
+<ul>
+  <li>We do <strong>not</strong> use advertising SDKs, and the App shows no ads.</li>
+  <li>We do <strong>not</strong> use any third-party analytics, attribution, or crash-reporting SDK. The App contains no Google Analytics, no Facebook SDK, no Firebase Analytics, no Sentry, and no comparable tracking library.</li>
+  <li>We do <strong>not</strong> collect your contacts, your calendar, your browsing history, your device advertising identifier (IDFA), or your health data.</li>
+  <li>We do <strong>not</strong> connect to your bank, and we never ask for banking credentials.</li>
+  <li>We do <strong>not</strong> track you across apps or websites owned by other companies, and we do not perform "tracking" as defined by Apple's App Tracking Transparency framework.</li>
+  <li>We do <strong>not</strong> sell or share your personal information (see §10).</li>
+</ul>
+
+<h2>3. Your ledger is not shared with other users</h2>
+<p>Despite the name, Family Budget does not currently have multi-user shared ledgers. "Family members" are simply labels you create inside your own account so you can tag who a transaction belongs to. Your data is scoped to your own account and is not visible to any other user of the App. This is enforced at the database level with row-level security.</p>
+
+<h2>4. Location — optional, and off with one tap</h2>
+<p>When you record a transaction, the App can automatically fill in <em>where</em> you were, so you do not have to type it.</p>
+<ul>
+  <li><strong>It is optional.</strong> iOS will ask for your permission the first time. If you decline, the App works normally — location is simply left blank.</li>
+  <li><strong>You can turn it off at any time</strong> inside the App: <strong>Settings → Auto location</strong>. When that switch is off, the App does not request your location at all.</li>
+  <li>You can also revoke the permission entirely in iOS <strong>Settings → Privacy &amp; Security → Location Services</strong>.</li>
+  <li><strong>We only use location while you are actively using the App.</strong> There is no background location tracking.</li>
+  <li><strong>We never store or transmit your GPS coordinates to our servers.</strong> The coordinates are turned into a place name on your device, using the operating system's built-in geocoding service (on iOS, this is provided by Apple and is subject to <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>). Only the short place name — text such as "Whole Foods Market" — is saved to your transaction and synced. The latitude and longitude are discarded.</li>
+</ul>
+
+<h2>5. AI processing — what leaves your device, and what does not</h2>
+<p>Three optional features use artificial intelligence. All of them run through our own server function on Supabase, which forwards the request to <strong>Anthropic's Claude API</strong>. You are never charged for AI beyond your subscription, and a daily fair-use limit applies.</p>
+
+<h3>a) Receipt photo recognition</h3>
+<p>If you take or choose a photo of a receipt, <strong>the image is sent to Anthropic's Claude API</strong> to extract the amount, category and a short description. The photo is processed in transit and is <strong>not stored by us</strong> — we operate no image storage, and the photo is not attached to your ledger entry. Only the extracted text fields are saved.</p>
+
+<h3>b) Voice entry</h3>
+<p><strong>Your audio recording never reaches our servers and is never sent to Anthropic.</strong> Speech is converted to text by your device's own operating-system speech recognition. On iOS, depending on your device and your iOS settings, Apple's speech recognition may process the audio on-device or on Apple's servers; that processing is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. Only the resulting <em>text</em> (for example, "coffee twelve dollars") is then sent to Anthropic's Claude API to be turned into a transaction.</p>
+
+<h3>c) Daily review</h3>
+<p>The App can generate a one-sentence reflection on your spending for the day. To do this, we send Anthropic <strong>only aggregate statistics</strong>, never your individual transactions: the date, the number of entries, your total spend and income for the day, which category was largest and its percentage, the difference versus the same weekday last week, and which categories are over budget. <strong>Your notes, member names, place names, and individual transaction lines are not sent.</strong></p>
+
+<h3>Anthropic and training</h3>
+<p>We use Anthropic's commercial Claude API. <strong>Anthropic does not train its models on data submitted through this API</strong>, per Anthropic's commercial terms. Anthropic may retain the request for a limited period for trust-and-safety purposes. See <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic's Privacy Policy</a> and <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms</a>. Your email address and account identity are <strong>not</strong> sent to Anthropic — the request carries only the content described above.</p>
+
+<h3>If you would rather not use AI at all</h3>
+<p>Every AI feature is optional. You can record every transaction manually by typing it. If you never take a receipt photo, never use voice entry, and never paste bill text, no content of yours is ever sent to Anthropic. Daily review is generated only when you open that feature; if generation fails or is unavailable, the App falls back to a summary computed entirely on your device.</p>
+
+<h2>6. Third parties we use</h2>
+<div class="tablewrap">
+<table>
+<tr><th>Provider</th><th>What it does</th><th>What it receives</th><th>Privacy policy</th></tr>
+<tr>
+  <td>Supabase Inc.</td>
+  <td>Account authentication, database and cloud sync. Hosted in the United States (West US).</td>
+  <td>Your email address, your ledger data, and your AI usage counter.</td>
+  <td><a href="https://supabase.com/privacy" rel="noopener">supabase.com/privacy</a></td>
+</tr>
+<tr>
+  <td>Anthropic PBC</td>
+  <td>AI processing for receipt recognition, voice/bill text parsing, and daily review.</td>
+  <td>Receipt images, transcribed text, pasted bill text, and aggregate daily statistics. No email address, no account identity.</td>
+  <td><a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a></td>
+</tr>
+<tr>
+  <td>RevenueCat, Inc.</td>
+  <td>Manages subscription entitlements and restore-purchase.</td>
+  <td>An app-specific user identifier and your subscription receipt status. No payment card details.</td>
+  <td><a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a></td>
+</tr>
+<tr>
+  <td>Apple Inc.</td>
+  <td>Sign in with Apple, App Store purchases, and the operating-system speech recognition and geocoding used by the App.</td>
+  <td>Your Apple ID identifier (if you use Sign in with Apple), payment processing, audio for speech recognition, and coordinates for geocoding.</td>
+  <td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td>
+</tr>
+</table>
+</div>
+
+<h2>7. International transfers</h2>
+<p>Our servers are in the United States. If you use the App from the European Economic Area, the United Kingdom, or Switzerland, your data is transferred to and processed in the United States. These transfers rely on the European Commission's Standard Contractual Clauses, which our processors (Supabase, Anthropic, RevenueCat) incorporate into their data processing agreements.</p>
+
+<h2>8. How long we keep your data</h2>
+<ul>
+  <li><strong>Your ledger:</strong> for as long as your account exists. We do not auto-delete it.</li>
+  <li><strong>Deleted transactions:</strong> the App uses soft deletion, so a deleted entry is flagged as deleted and hidden but may persist in the database until your account is deleted. This is what lets deletions propagate correctly to your other devices.</li>
+  <li><strong>Receipt photos and voice audio:</strong> not retained by us at all.</li>
+  <li><strong>Data sent to Anthropic:</strong> retained by Anthropic only for a limited period under their commercial terms, and not used for model training.</li>
+  <li><strong>AI usage counters:</strong> retained while your account exists; they contain no ledger content.</li>
+  <li><strong>After account deletion:</strong> your data is deleted from our production database within 30 days. Encrypted backups may retain it for up to 90 days, after which they expire.</li>
+  <li><strong>Local data on your device:</strong> deleting the App from your device deletes the local database with it.</li>
+</ul>
+
+<h2>9. Security</h2>
+<p>All network traffic uses HTTPS/TLS. Your session tokens are held in the iOS Keychain via Secure Store, not in general-purpose storage. Every cloud table enforces row-level security so that a request can only ever read or write rows belonging to the authenticated account. Our AI API keys live only on the server and are never shipped inside the App. No system is perfectly secure, and we cannot guarantee absolute security.</p>
+
+<h2>10. Your rights</h2>
+
+<h3>Everyone</h3>
+<ul>
+  <li><strong>Export your data.</strong> The App has a built-in export that writes your full transaction history to a CSV file you can save or send anywhere. No request to us is needed.</li>
+  <li><strong>Correct or delete individual entries</strong> directly in the App at any time.</li>
+  <li><strong>Turn off location</strong> in Settings → Auto location.</li>
+  <li><strong>Stop all AI processing</strong> by simply not using the photo, voice, paste and daily-review features.</li>
+</ul>
+
+<h3>Deleting your account</h3>
+<p>To delete your account and all associated data, email <a href="mailto:dosmallnw@gmail.com?subject=Delete%20my%20Family%20Budget%20account">dosmallnw@gmail.com</a> from the email address registered to your account, with the subject "Delete my Family Budget account". We will verify the request and delete your account within 30 days, and confirm by email when it is done. There is no charge and no requirement to give a reason. If you signed in with Apple using "Hide My Email", send your request from the relay address so we can match it to your account. To also remove the local copy, delete the App from your device.</p>
+
+<h3>GDPR (EEA, UK, Switzerland)</h3>
+<p>If you are in the EEA, the UK or Switzerland you have the right to: access your personal data; rectify inaccurate data; erase your data ("right to be forgotten"); restrict processing; object to processing based on legitimate interests; data portability (the in-app CSV export satisfies this in a machine-readable format); and withdraw consent at any time, without affecting the lawfulness of processing carried out before withdrawal. To exercise any of these, email <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a>. We respond within 30 days. You also have the right to lodge a complaint with your local supervisory authority.</p>
+<p>We do not carry out automated decision-making that produces legal or similarly significant effects about you. The AI features generate text suggestions and commentary only; you always review and confirm what gets saved.</p>
+
+<h3>CCPA/CPRA (California)</h3>
+<p>If you are a California resident, you have the right to know what personal information we collect and why (set out in §2 above); the right to delete it; the right to correct it; and the right to non-discrimination for exercising these rights.</p>
+<p><strong>We do not sell your personal information, and we have not sold it in the preceding 12 months. We do not share your personal information for cross-context behavioural advertising.</strong> We do not use or disclose sensitive personal information for purposes other than those permitted under the CPRA. Because we do not sell or share, we do not offer a "Do Not Sell or Share My Personal Information" link; there is nothing to opt out of. The categories of personal information we collect are identifiers (email address, account ID), commercial information (your transaction records), geolocation data (a coarse place name, only if you enable it), and audio/visual information (receipt photos and speech, both processed transiently and not retained). We collect these from you directly. To exercise your California rights, email <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a>. You may use an authorised agent to submit a request on your behalf.</p>
+
+<h2>11. Children's privacy</h2>
+<p>Family Budget is not directed to children. It is rated for users aged 4+ in the App Store only because it contains no objectionable content, not because it is designed for children.</p>
+<p><strong>You must be at least 13 years old to create an account, and at least 16 if you are in the European Economic Area or the United Kingdom</strong> (or the higher minimum age set by your country's implementation of GDPR Article 8). We do not knowingly collect personal information from children under those ages, as required by the U.S. Children's Online Privacy Protection Act (COPPA) and GDPR Article 8. We do not ask for age or knowingly build profiles of minors.</p>
+<p>If you are a parent or guardian and you believe your child has created an account or provided us with personal information, please email <a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a> and we will verify and delete the account and its data promptly, and in any event within 30 days.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>If we change this policy we will update the "Last updated" date at the top of this page. If a change materially affects how we handle your data, we will give notice inside the App before it takes effect, and where the law requires it, ask for your consent again.</p>
+
+<h2>13. Contact</h2>
+<p>Questions, requests, or complaints about privacy:<br>
+<a href="mailto:dosmallnw@gmail.com">dosmallnw@gmail.com</a></p>
+<p>We aim to reply within 7 days, and always within the 30 days required by GDPR and the CCPA.</p>
+
+<hr>
+<p class="meta">Family Budget (家庭账本) &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="privacy.zh.html">简体中文版</a></p>
+
+</body>
+</html>
