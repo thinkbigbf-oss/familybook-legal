@@ -25,6 +25,6 @@ These URLs are what `EXPO_PUBLIC_LEGAL_PRIVACY_URL` / `EXPO_PUBLIC_LEGAL_TERMS_U
 
 ## Notes
 
-- Contact email `dosmallnw@gmail.com` is real and monitored — App Store reviewers do test it.
+- Contact email `support@douhouse.com` is real and monitored — App Store reviewers do test it.
 - Account deletion is handled by email request; see §10 of the Privacy Policy.
 - Content is fact-checked against the app source as of 2026-07-17. **If the app's data handling changes, update these pages and the "Last updated" date.**
