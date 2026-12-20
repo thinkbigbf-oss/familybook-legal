@@ -50,8 +50,11 @@
 <p class="lang"><strong>English</strong> &middot; <a href="privacy.zh.html">简体中文</a> &middot; <a href="terms.html">Terms of Service</a></p>
 
 <section aria-labelledby="privacy-version-309">
-<h2 id="privacy-version-309">Cash Diary 3.0.9: Optional AI summaries</h2>
+<h2 id="privacy-version-309">Cash Diary 3.0.9: AI summaries and purchases</h2>
 <p>Updated December 20, 2026. The 3.0.8 information below continues to apply except as described in this section.</p>
+<h3>Purchases in the StoreKit build</h3>
+<p>In the 3.0.9 build that uses Apple StoreKit directly, the app uses Apple’s App Store and StoreKit to display products and offers, check introductory-offer eligibility, and purchase or restore subscriptions and other purchases. Apple processes payments; the app receives verified transaction and entitlement information from StoreKit to unlock features. We do not receive your payment-card details. This build does not send purchase information to RevenueCat. Purchases are separate from ledger storage and syncing.</p>
+<p>The RevenueCat descriptions below apply to versions or builds that use RevenueCat, including 3.0.8, and remain for those users. This change does not describe the retention or deletion of information previously processed by RevenueCat; please see its privacy policy for its practices.</p>
 <p>AI summaries are optional and require you to configure an HTTPS address, API key and model for an AI service you choose. The app stores the configuration and key in the device’s secure storage. Testing a connection may send a short example to the configured service; requesting a model list contacts that service.</p>
 <p>When you request a summary, the app sends selected locally available ledger entries directly to the configured service. The submitted information can include date, transaction type, amount, currency, category, subcategory and notes. Large requests may be sent in batches; the service’s responses may be sent back to the same service for a combined summary. Results and task information are stored on your device.</p>
 <p>Automatic daily summaries are off by default. If you expressly enable them, the app may send the previous complete day’s entries and process missed authorized days when execution is available. If you authorize background processing, the app may send requests while not open; availability and timing depend on the device and system. You can turn off automatic summaries in the app. The app attempts to cancel an in-progress request, but information already transmitted cannot be recalled and may still incur charges.</p>
@@ -223,7 +226,7 @@
   <td><a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a></td>
 </tr>
 <tr>
-  <td>RevenueCat, Inc.</td>
+  <td>RevenueCat, Inc. (versions or builds using RevenueCat)</td>
   <td>Manages subscription entitlements and restore-purchase.</td>
   <td>An app-specific user identifier and your subscription receipt status. No payment card details.</td>
   <td><a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a></td>
@@ -238,7 +241,7 @@
 </div>
 
 <h2>7. International transfers</h2>
-<p>Our servers are in the United States. If you use the App from the European Economic Area, the United Kingdom, or Switzerland, your data is transferred to and processed in the United States. These transfers rely on the European Commission's Standard Contractual Clauses, which our processors (Supabase, Anthropic, RevenueCat) incorporate into their data processing agreements.</p>
+<p>For the earlier versions covered by this policy, our servers are in the United States. If you use those versions from the European Economic Area, the United Kingdom, or Switzerland, your data is transferred to and processed in the United States. These transfers rely on the European Commission's Standard Contractual Clauses, which the processors used by those versions (Supabase, Anthropic, and, where integrated, RevenueCat) incorporate into their data processing agreements. For the 3.0.9 StoreKit build, see the 3.0.9 section above; the AI provider you choose has its own transfer practices.</p>
 
 <h2>8. How long we keep your data</h2>
 <ul>
